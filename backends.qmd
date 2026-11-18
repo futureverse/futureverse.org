@@ -52,11 +52,11 @@ backends that you as an end-user can choose from.
 | **future**<br> `multisession`  | 📶<br>♻️<br>        | parallelly via background R sessions on current machine<br>Examples: `plan(multisession)` and `plan(multisession, workers = 2)`
 | **future**<br> `cluster`       | 📶<br>♻️[^1]<br>       | parallelly in external R sessions on current, local, and/or remote machines<br>Examples: `plan(cluster, workers = "raspberry-pi")`, `plan(cluster, workers = c("localhost", "n1", "n1", "pi.example.org"))`
 | **future**<br> `multicore`     | 📶<br>♻️<br> | (not recommended) parallelly via forked R processes on current machine; not with GUIs like RStudio; not on Windows<br>Examples: `plan(multicore)` and `plan(multicore, workers = 2)`
-| **[future.callr]**<br> `callr`                    | 📶<br>♻️<br> | parallelly via transient **[callr]** background R sessions on current machine; all memory is returned when as each future is resolved<br>Examples: `plan(future.callr::callr)` and `plan(future.callr::callr, workers = 2)`
+| **[future.callr]**<br> `callr`                    | 📶<br>♻️<br> | parallelly via transient **[callr]** background R sessions on current machine; all memory is returned when each future is resolved<br>Examples: `plan(future.callr::callr)` and `plan(future.callr::callr, workers = 2)`
 | **[future.mirai]**<br> `mirai_multisession`       | 📶<br>♻️<br> | parallelly via **[mirai]** background R sessions on current machine; low latency<br>Examples: `plan(future.mirai::mirai_multisession)` and `plan(future.mirai::mirai_multisession, workers = 2)`
 | **[future.mirai]**<br> `mirai_cluster`            |♻️<br> | parallelly via **[mirai]** daemons running locally or remotely<br>Example: `plan(future.mirai::mirai_cluster)`
-| **[future.batchtools]**<br> `batchtools_lsf`<br>`batchtools_openlava`<br>`batchtools_sge`<br>`batchtools_slurm`<br>`batchtools_torque` | 📶[^2]<br> ♻️<br> | parallelly on HPC job schedulers (Load Sharing Facility [LSF], [OpenLava], [TORQUE/PBS], Sun/Son of/Oracle/Univa/Altair Grid Engine [SGE], [Slurm]) via **[batchtools]**; for long-running tasks; high latency<br>Example: `plan(future.batchtools::batchtools_slurm)` |
-| **[future.p2p]**[^3]<br> `cluster` | | ⚠️ prototype & proof of concept of a peer-to-peer cluster<br>Example: `plan(future.p2p::cluster, cluster = "alice/friends")` |
+| **[future.batchtools]**<br> `batchtools_lsf`<br>`batchtools_openlava`<br>`batchtools_sge`<br>`batchtools_slurm`<br>`batchtools_torque` | 📶<br>♻️<br> | parallelly on HPC job schedulers (Load Sharing Facility [LSF], [OpenLava], [TORQUE/PBS], Sun/Son of/Oracle/Univa/Altair Grid Engine [SGE], [Slurm]) via **[batchtools]**; for long-running tasks; high latency<br>Example: `plan(future.batchtools::batchtools_slurm)` |
+| **[future.p2p]**[^2]<br> `cluster` | | ⚠️ prototype & proof of concept of a peer-to-peer cluster<br>Example: `plan(future.p2p::cluster, cluster = "alice/friends")` |
 
 📶: futures relay progress updates in real-time via **[progressify]** and **[progressr]**<br>
 ♻️: futures are interruptible and restartable<br>
@@ -70,9 +70,7 @@ used anywhere future-based code is used.
 
 
 [^1]: for this combination, progress updates are disabled by default
-[^2]: for this combination, support for future cancellation will be
-      added in a future release
-[^3]: **future.p2p** is a prototype and a proof of concept for what is
+[^2]: **future.p2p** is a prototype and a proof of concept for what is
       possible - it is not production ready
 
 
