@@ -224,7 +224,7 @@ foundation that a large share of the R ecosystem is built on.
 :::
 ::: {.stat}
 [~600]{.stat-value}
-[direct reverse dependencies re-checked before every single release]{.stat-label}
+[direct reverse dependencies, growing +40%/year, re-checked before every single release]{.stat-label}
 :::
 ::: {.stat}
 [since 2015]{.stat-value}

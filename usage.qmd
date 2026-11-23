@@ -188,7 +188,7 @@ and **furrr** (top 1.3%), the corresponding number of packages is ~335
 
 If we consider recursive dependencies too, that is, packages that
 need (depends or imports) the **future** package either directly or
-indirectly via another package, then ~1,300 (5.1%) of all ~25,700 CRAN
+indirectly via another package, then ~1,300 (5.1%) of all ~25,800 CRAN
 packages rely on the future framework for processing (November 2026).
 
 <!--
@@ -198,8 +198,8 @@ db <- as.data.frame(available.packages(repos = repos))
 all_pkgs <- unique(db$Package)
 n_all <- length(all_pkgs)
 message("Number of packages: ", n_all)
-## Number of packages: 25722 (CRAN only)
-## Number of packages: 28107 (CRAN+Bioconductor)
+## Number of packages: 25805 (CRAN only)
+## Number of packages: 28190 (CRAN+Bioconductor)
 
 pkg <- "future"
 
@@ -211,8 +211,8 @@ first <- tools::package_dependencies(
 first <- intersect(first, all_pkgs)
 n <- length(first)
 message(sprintf("Direct reverse dependencies: %d (%.1f%%) of %d",  n, 100*n/n_all, n_all))
-## Direct reverse dependencies: 574 (2.2%) of 25722 (CRAN only)
-## Direct reverse dependencies: 599 (2.1%) of 28107 (CRAN+Bioconductor)
+## Direct reverse dependencies: 576 (2.2%) of 25805 (CRAN only)
+## Direct reverse dependencies: 601 (2.1%) of 28190 (CRAN+Bioconductor)
 
 ## Hard reverse deps ("needs")
 hard <- tools::package_dependencies(
@@ -221,8 +221,8 @@ hard <- tools::package_dependencies(
 )[[pkg]]
 n <- length(hard)
 message(sprintf("Hard reverse dependencies: %d (%.1f%%) of %d",  n, 100*n/n_all, n_all))
-## Hard reverse dependencies: 1310 (5.1%) of 25722 (CRAN only)
-## Hard reverse dependencies: 1457 (5.2%) of 28107 (CRAN+Bioconductor)
+## Hard reverse dependencies: 1312 (5.1%) of 25805 (CRAN only)
+## Hard reverse dependencies: 1459 (5.2%) of 28190 (CRAN+Bioconductor)
 
 ## All, incl. Suggests (inflates; what you computed)
 alld <- tools::package_dependencies(
@@ -232,8 +232,8 @@ alld <- tools::package_dependencies(
 alld <- intersect(alld, all_pkgs)
 n <- length(alld)
 message(sprintf("All (incl. Suggests) reverse dependencies: %d (%.1f%%) of %d",  n, 100*n/n_all, n_all))
-## All (incl. Suggests) reverse dependencies: 23602 (91.8%) of 25722 (CRAN only)
-## All (incl. Suggests) reverse dependencies: 25959 (92.4%) of 28107 (CRAN+Bioconductor)
+## All (incl. Suggests) reverse dependencies: 23683 (91.8%) of 25805 (CRAN only)
+## All (incl. Suggests) reverse dependencies: 26040 (92.4%) of 28190 (CRAN+Bioconductor)
 -->
 
 ![](figures/downloads_over_time_on_CRAN.png){
