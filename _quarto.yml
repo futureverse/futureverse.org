@@ -117,7 +117,7 @@ website:
   announcement: 
     icon: alarm
     dismissable: false
-    content: "I'll present at [COMPUTE! 2026 Paris](/talks.html)"
+    content: "My slides from [COMPUTE! 2026 Paris](/talks.html) are now online"
     type: info
     position: below-navbar
 

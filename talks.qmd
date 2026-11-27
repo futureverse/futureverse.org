@@ -62,7 +62,7 @@ talk(
       date = "2026-11-25",
     duration = "25 minutes",
       urls = c(
-         "HTML slides" = NULL,
+         "HTML slides" = "https://henrikbengtsson.github.io/talk-compute2026-futurize/#/",
 #         Abstract = "https://compute.events/paris2026/schedule.html",
         "Event" = "https://compute.events/paris2026/schedule.html"
       )
