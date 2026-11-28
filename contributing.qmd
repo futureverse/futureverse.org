@@ -7,7 +7,10 @@ Thank you for considering contributing to the Futureverse ecosystem of
 R packages, which are developed under the
 [futureverse](https://github.com/futureverse) GitHub organization.
 
-This page describes conventions that apply to all Futureverse packages.
+This page describes conventions that apply to all Futureverse
+packages. Individual repositories may add their own `CONTRIBUTING.md`
+with package-specific details (e.g. testing instructions); where one
+exists, follow it in addition to this guide.
 
 ## Branching model
 
@@ -17,11 +20,12 @@ Most Futureverse repositories use the [Git Flow] branching model (the
 * `develop` contains the latest contributions and other code that will appear in the next release.
 * `master`/`main` contains the code of the latest release — exactly what is currently on CRAN.
 
-Please target **`develop`** with your pull request, not `master`/`main`.
+Unless a repository's own `CONTRIBUTING.md` says otherwise, target
+**`develop`** with your pull request, not `master`/`main`.
 
 ## How to contribute
 
-1. Check existing issues in the relevant repository before opening a
+1. Check existing [issues](https://github.com/futureverse) in the relevant repository before opening a
    new one, to avoid duplicates.
 2. For non-trivial changes, open an issue first to discuss the
    approach before investing time in a pull request.
@@ -30,6 +34,18 @@ Please target **`develop`** with your pull request, not `master`/`main`.
 5. Add or update tests and documentation (roxygen2 comments, `NEWS.md`) as appropriate.
 6. Open a pull request against `develop`. Your PR should pass `R CMD
    check --as-cran`, which is also verified by GitHub Actions.
+
+## Use of agentic AI
+
+We do accept contributions based on careful, human use of AI
+assistance. Please state when you have used agentic AI and which tools
+and models were involved.
+
+Please keep in mind that we also have access to AI
+agents. Contributions with minimal human involvement are of much less
+value to us and may even introduce an extra burden for us to perform
+the same tasks ourselves. This is why we find it useful that code
+contributions are coupled with an issue.
 
 ## Code of Conduct
 
