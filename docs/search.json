@@ -389,6 +389,6 @@
     "href": "contributing.html#use-of-agentic-ai",
     "title": "Contributing Guide",
     "section": "Use of agentic AI",
-    "text": "Use of agentic AI\nWe do accept contributions based on careful, human use of AI assistance. Please state when you have used agentic AI and which tools and models were involved.\nPlease keep in mind that we also have access to AI agents. Contributions with minimal human involvement are of much less value to us and may even introduce an extra burden for us to perform the same tasks ourselves. This is why we find it useful that code contributions are coupled with an issue."
+    "text": "Use of agentic AI\nWe do accept contributions based on careful, human use of AI assistance. Please state when you have used agentic AI and which tools and models were involved.\nPlease keep in mind that we also have access to AI agents. Contributions with minimal human involvement are of much less value to us and may even introduce an extra burden. This is why we find it useful that code contributions are coupled with a discussion in an issue."
   }
 ]
