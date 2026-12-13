@@ -84,6 +84,8 @@ preview: images/site_preview.png
 
 
 
+<p style="margin-bottom: 1.5rem;"><a href="https://www.jottr.org/tags/future/index.xml"><i class="bi bi-rss-fill" aria-hidden="true"></i> Subscribe via RSS</a></p>
+
  
 
 <div class="listItem">
@@ -347,7 +349,7 @@ preview: images/site_preview.png
  </div>
  <div class="itemDetails">
   <div class="itemHeader">
-   <div class="itemTitle"><a href="https://www.jottr.org/2022/04/22/parallelly-1.31.1/">parallelly 1.31.1: Better at Inferring Number of CPU Cores with CGroups and Linux Containers</a>
+   <div class="itemTitle"><a href="https://www.jottr.org/2022/04/22/parallelly-1.31.1/">parallelly 1.31.1: Better at Inferring Number of CPU Cores with Cgroups and Linux Containers</a>
    </div>
   </div>
   <div class="itemMeta">

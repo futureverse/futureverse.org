@@ -122,6 +122,8 @@ if (nzchar(image)) {
 </div>
 <% } ## blog_post() %>
 
+<p style="margin-bottom: 1.5rem;"><a href="https://www.jottr.org/tags/future/index.xml"><i class="bi bi-rss-fill" aria-hidden="true"></i> Subscribe via RSS</a></p>
+
  
 
 <% blog_post(

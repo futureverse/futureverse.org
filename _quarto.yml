@@ -128,7 +128,9 @@ format:
     toc: false
     respect-user-color-scheme: true
     css: assets/custom.css
-    include-in-header: _mastodon-verify.html
+    include-in-header:
+      - _mastodon-verify.html
+      - _rss-feed.html
     axe:
       output: console
 
