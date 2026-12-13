@@ -5,7 +5,7 @@ SHELL=bash
 ## generated blog.qmd is included as long as it exists by the time it is used.
 FILES ?= $(wildcard *.qmd) $(wildcard now/*.qmd) $(wildcard roadmap/*.qmd)
 
-PACKAGES ?= doFuture future futurize future.apply future.batchtools future.callr future.mirai future.mapreduce future.p2p future.tests future.tools futureverse globals listenv marshal parallelly progressify progressr rw
+PACKAGES ?= doFuture future futurize future.apply future.batchtools future.callr future.mirai future.mizu future.mapreduce future.p2p future.tests future.tools futureverse globals listenv marshal parallelly progressify progressr rw
 
 DOMAIN ?= futureverse.org
 
