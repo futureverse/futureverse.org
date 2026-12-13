@@ -392,6 +392,10 @@ gtag('config', 'G-SB3EQSD9FR', { 'anonymize_ip': true});
     <a class="dropdown-item" href="https://future.mirai.futureverse.org">
  <span class="dropdown-text">future.mirai (parallelize via mirai)</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="https://future.mizu.futureverse.org">
+ <span class="dropdown-text">future.mizu (parallelize via mizu)</span></a>
+  </li>  
         <li><hr class="dropdown-divider"></li>
         <li class="dropdown-header">Progress Reporting</li>
         <li>
@@ -606,12 +610,17 @@ gtag('config', 'G-SB3EQSD9FR', { 'anonymize_ip': true});
 <td style="text-align: left;">parallelly via <strong><a href="https://cran.r-project.org/package=mirai">mirai</a></strong> daemons running locally or remotely<br>Example: <code>plan(future.mirai::mirai_cluster)</code></td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><strong><a href="https://future.mizu.futureverse.org">future.mizu</a></strong><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a><br> <code>mizu_multisession</code></td>
+<td style="text-align: left;">📶<br></td>
+<td style="text-align: left;">parallelly via <strong><a href="https://cran.r-project.org/package=mizu">mizu</a></strong> background R sessions on current machine; data is exchanged via shared memory<br>Examples: <code>plan(future.mizu::mizu_multisession)</code> and <code>plan(future.mizu::mizu_multisession, workers = 2)</code></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><strong><a href="https://future.batchtools.futureverse.org">future.batchtools</a></strong><br> <code>batchtools_lsf</code><br><code>batchtools_openlava</code><br><code>batchtools_sge</code><br><code>batchtools_slurm</code><br><code>batchtools_torque</code></td>
 <td style="text-align: left;">📶<br>♻️<br></td>
 <td style="text-align: left;">parallelly on HPC job schedulers (Load Sharing Facility <a href="https://en.wikipedia.org/wiki/Platform_LSF">LSF</a>, <a href="https://en.wikipedia.org/wiki/OpenLava">OpenLava</a>, <a href="https://en.wikipedia.org/wiki/TORQUE">TORQUE/PBS</a>, Sun/Son of/Oracle/Univa/Altair Grid Engine <a href="https://en.wikipedia.org/wiki/Oracle_Grid_Engine">SGE</a>, <a href="https://en.wikipedia.org/wiki/Slurm_Workload_Manager">Slurm</a>) via <strong><a href="https://cran.r-project.org/package=batchtools">batchtools</a></strong>; for long-running tasks; high latency<br>Example: <code>plan(future.batchtools::batchtools_slurm)</code></td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><strong><a href="https://future.p2p.futureverse.org">future.p2p</a></strong><a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a><br> <code>cluster</code></td>
+<tr class="even">
+<td style="text-align: left;"><strong><a href="https://future.p2p.futureverse.org">future.p2p</a></strong><a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a><br> <code>cluster</code></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">⚠️ prototype &amp; proof of concept of a peer-to-peer cluster<br>Example: <code>plan(future.p2p::cluster, cluster = "alice/friends")</code></td>
 </tr>
@@ -627,7 +636,8 @@ gtag('config', 'G-SB3EQSD9FR', { 'anonymize_ip': true});
 
 <ol>
 <li id="fn1"><p>for this combination, progress updates are disabled by default<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p><strong>future.p2p</strong> is a prototype and a proof of concept for what is possible - it is not production ready<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p><strong>future.mizu</strong> is not yet on CRAN; see its website for how to install it<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn3"><p><strong>future.p2p</strong> is a prototype and a proof of concept for what is possible - it is not production ready<a href="#fnref3" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

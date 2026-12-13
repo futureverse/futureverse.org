@@ -55,8 +55,9 @@ backends that you as an end-user can choose from.
 | **[future.callr]**<br> `callr`                    | 📶<br>♻️<br> | parallelly via transient **[callr]** background R sessions on current machine; all memory is returned when each future is resolved<br>Examples: `plan(future.callr::callr)` and `plan(future.callr::callr, workers = 2)`
 | **[future.mirai]**<br> `mirai_multisession`       | 📶<br>♻️<br> | parallelly via **[mirai]** background R sessions on current machine; low latency<br>Examples: `plan(future.mirai::mirai_multisession)` and `plan(future.mirai::mirai_multisession, workers = 2)`
 | **[future.mirai]**<br> `mirai_cluster`            |♻️<br> | parallelly via **[mirai]** daemons running locally or remotely<br>Example: `plan(future.mirai::mirai_cluster)`
+| **[future.mizu]**[^2]<br> `mizu_multisession` | 📶<br> | parallelly via **[mizu]** background R sessions on current machine; data is exchanged via shared memory<br>Examples: `plan(future.mizu::mizu_multisession)` and `plan(future.mizu::mizu_multisession, workers = 2)`
 | **[future.batchtools]**<br> `batchtools_lsf`<br>`batchtools_openlava`<br>`batchtools_sge`<br>`batchtools_slurm`<br>`batchtools_torque` | 📶<br>♻️<br> | parallelly on HPC job schedulers (Load Sharing Facility [LSF], [OpenLava], [TORQUE/PBS], Sun/Son of/Oracle/Univa/Altair Grid Engine [SGE], [Slurm]) via **[batchtools]**; for long-running tasks; high latency<br>Example: `plan(future.batchtools::batchtools_slurm)` |
-| **[future.p2p]**[^2]<br> `cluster` | | ⚠️ prototype & proof of concept of a peer-to-peer cluster<br>Example: `plan(future.p2p::cluster, cluster = "alice/friends")` |
+| **[future.p2p]**[^3]<br> `cluster` | | ⚠️ prototype & proof of concept of a peer-to-peer cluster<br>Example: `plan(future.p2p::cluster, cluster = "alice/friends")` |
 
 📶: futures relay progress updates in real-time via **[progressify]** and **[progressr]**<br>
 ♻️: futures are interruptible and restartable<br>
@@ -70,7 +71,9 @@ used anywhere future-based code is used.
 
 
 [^1]: for this combination, progress updates are disabled by default
-[^2]: **future.p2p** is a prototype and a proof of concept for what is
+[^2]: **future.mizu** is not yet on CRAN; see its website for how to
+      install it
+[^3]: **future.p2p** is a prototype and a proof of concept for what is
       possible - it is not production ready
 
 
@@ -80,6 +83,7 @@ used anywhere future-based code is used.
 [future.batchtools]: https://future.batchtools.futureverse.org
 [future.callr]: https://future.callr.futureverse.org
 [future.mirai]: https://future.mirai.futureverse.org
+[future.mizu]: https://future.mizu.futureverse.org
 [future.p2p]: https://future.p2p.futureverse.org
 [future.tests]: https://future.tests.futureverse.org
 [furrr]: https://furrr.futureverse.org
@@ -90,6 +94,7 @@ used anywhere future-based code is used.
 [batchtools]: https://cran.r-project.org/package=batchtools
 [callr]: https://cran.r-project.org/package=callr
 [mirai]: https://cran.r-project.org/package=mirai
+[mizu]: https://cran.r-project.org/package=mizu
 
 [TORQUE/PBS]: https://en.wikipedia.org/wiki/TORQUE
 [Slurm]: https://en.wikipedia.org/wiki/Slurm_Workload_Manager

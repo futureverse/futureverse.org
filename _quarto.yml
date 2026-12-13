@@ -53,6 +53,8 @@ website:
             href: https://future.callr.futureverse.org
           - text: "future.mirai (parallelize via mirai)"
             href: https://future.mirai.futureverse.org
+          - text: "future.mizu (parallelize via mizu)"
+            href: https://future.mizu.futureverse.org
           - text: "---"
           - text: "Progress Reporting"
           - text: "progressify 💫 (one-stop all-in-one solution)"

@@ -17,6 +17,7 @@ globals
 html
 listenv
 mirai
+mizu
 parallelize
 parallelly
 progressr

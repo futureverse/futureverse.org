@@ -49,6 +49,9 @@ Implementation of the Future API on top of the **callr** package. This allows yo
 * **[future.mirai]** - _A Future API for Parallel Processing using mirai_<br>
 Implementation of the Future API on top of the **mirai** package. This allows you to process futures, as defined by the **future** package, in parallel out of the box, on local and remote machines. The **mirai** package implements distributed computing via local or network resources and supports Transport Layer Security over TCP/IP for remote connections.
 
+* **[future.mizu]** - _Parallel Future Backend using 'mizu'_<br>
+Implementation of the Future API on top of the **mizu** package. This allows you to process futures, as defined by the **future** package, in parallel on your local (Linux, macOS, Windows) machine. The main R process and the parallel workers exchange data via shared memory. The package is not yet on CRAN.
+
 
 ### Reporting on progress
 
@@ -102,6 +105,7 @@ _PROTOTYPE_: Provides an R interface to run R code in a sandboxed WebAssembly (W
 [future.batchtools]: https://future.batchtools.futureverse.org
 [future.callr]: https://future.callr.futureverse.org
 [future.mirai]: https://future.mirai.futureverse.org
+[future.mizu]: https://future.mizu.futureverse.org
 [progressr]: https://progressr.futureverse.org
 [future.tests]: https://future.tests.futureverse.org
 [parallelly]: https://parallelly.futureverse.org

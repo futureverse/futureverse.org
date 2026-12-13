@@ -376,6 +376,10 @@ gtag('config', 'G-SB3EQSD9FR', { 'anonymize_ip': true});
     <a class="dropdown-item" href="https://future.mirai.futureverse.org">
  <span class="dropdown-text">future.mirai (parallelize via mirai)</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="https://future.mizu.futureverse.org">
+ <span class="dropdown-text">future.mizu (parallelize via mizu)</span></a>
+  </li>  
         <li><hr class="dropdown-divider"></li>
         <li class="dropdown-header">Progress Reporting</li>
         <li>
@@ -562,6 +566,7 @@ A 'BiocParallelParam' class for using futures with the **BiocParallel** framewor
 <li><p><strong><a href="https://future.batchtools.futureverse.org">future.batchtools</a></strong> - <em>A Future API for Parallel and Distributed Processing using batchtools</em><br> Implementation of the Future API on top of the <strong>batchtools</strong> package. This allows you to process futures, as defined by the <strong>future</strong> package, in parallel out of the box, not only on your local machine or ad-hoc cluster of machines, but also via high-performance compute (HPC) job schedulers such as LSF, OpenLava, Slurm, SGE, and TORQUE/PBS, e.g.&nbsp;<code>y &lt;- future.apply::future_lapply(files, FUN = process)</code>.</p></li>
 <li><p><strong><a href="https://future.callr.futureverse.org">future.callr</a></strong> - <em>A Future API for Parallel Processing using callr</em><br> Implementation of the Future API on top of the <strong>callr</strong> package. This allows you to process futures, as defined by the <strong>future</strong> package, in parallel out of the box, on your local (Linux, macOS, Windows, …) machine. Contrary to backends relying on the <strong>parallel</strong> package (e.g.&nbsp;<code>future::multisession</code>), the <code>callr</code> backend provided here can run more than 125 parallel R processes.</p></li>
 <li><p><strong><a href="https://future.mirai.futureverse.org">future.mirai</a></strong> - <em>A Future API for Parallel Processing using mirai</em><br> Implementation of the Future API on top of the <strong>mirai</strong> package. This allows you to process futures, as defined by the <strong>future</strong> package, in parallel out of the box, on local and remote machines. The <strong>mirai</strong> package implements distributed computing via local or network resources and supports Transport Layer Security over TCP/IP for remote connections.</p></li>
+<li><p><strong><a href="https://future.mizu.futureverse.org">future.mizu</a></strong> - <em>Parallel Future Backend using ‘mizu’</em><br> Implementation of the Future API on top of the <strong>mizu</strong> package. This allows you to process futures, as defined by the <strong>future</strong> package, in parallel on your local (Linux, macOS, Windows) machine. The main R process and the parallel workers exchange data via shared memory. The package is not yet on CRAN.</p></li>
 </ul>
 </section>
 <section id="reporting-on-progress" class="level3">
